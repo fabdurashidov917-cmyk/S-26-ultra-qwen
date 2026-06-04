@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samsung Galaxy S26 Ultra — Cobalt Violet | Official Purchase</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.16/index.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root {
+    --nflx-bg: #141414;
+    --nflx-red: #E50914;
+    --nflx-red-hover: #f40612;
+    --nflx-card: #1f1f1f;
+    --nflx-muted: #a3a3a3;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--nflx-bg);
+    color: #fff;
+    margin: 0;
+    overflow-x: hidden;
+  }
+  .nflx-gradient {
+    background: linear-gradient(180deg, rgba(20,20,20,0) 0%, rgba(20,20,20,0.6) 40%, rgba(20,20,20,1) 100%);
+  }
+  .nflx-gradient-h {
+    background: linear-gradient(90deg, rgba(20,20,20,1) 0%, rgba(20,20,20,0.8) 25%, rgba(20,20,20,0) 50%);
+  }
+  .nflx-gradient-r {
+    background: linear-gradient(90deg, rgba(20,20,20,0) 50%, rgba(20,20,20,0.8) 75%, rgba(20,20,20,1) 100%);
+  }
+  .btn-buy {
+    background: var(--nflx-red);
+    transition: all 0.2s ease;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+  .btn-buy:hover {
+    background: var(--nflx-red-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(229, 9, 20, 0.4);
+  }
+  .btn-ghost {
+    background: rgba(109, 109, 110, 0.7);
+    transition: all 0.2s ease;
+  }
+  .btn-ghost:hover { background: rgba(109, 109, 110, 0.4); }
+  .row-scroll {
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding: 0 4vw;
+  }
+  .row-scroll::-webkit-scrollbar { display: none; }
+  .card-snap { scroll-snap-align: start; flex: 0 0 auto; }
+  .feature-card {
+    width: 280px;
+    aspect-ratio: 16/9;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.35s cubic-bezier(.2,.8,.2,1), box-shadow 0.35s;
+  }
+  .feature-card:hover {
+    transform: scale(1.08) translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+    z-index: 10;
+  }
+  .feature-card img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 0.4s;
+  }
+  .feature-card:hover img { transform: scale(1.05); }
+  .feature-card .card-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 50%, rgba(0,0,0,0.9) 100%);
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 1rem;
+  }
+  .feature-card .card-overlay h4 { font-size: 1rem; font-weight: 700; margin-bottom: 0.25rem; }
+  .feature-card .card-overlay p { font-size: 0.75rem; color: var(--nflx-muted); }
+  .nav-main {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+    padding: 1rem 4vw;
+    background: linear-gradient(180deg, rgba(0,0,0,0.7) 0%, transparent 100%);
+    transition: background 0.3s ease;
+  }
+  .nav-main.scrolled {
+    background: rgba(20,20,20,0.98);
+    backdrop-filter: blur(8px);
+  }
+  .hero-section {
+    position: relative;
+    min-height: 92vh;
+    display: flex; align-items: center;
+    padding: 6rem 4vw 3rem;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background: url('https://image.qwenlm.ai/public_source/864cf0cd-576d-4c37-952e-aad3293bab1a/17585b667-bbea-447c-905d-3cd26f537473.png') center/cover no-repeat;
+    filter: brightness(0.55) saturate(1.1);
+  }
+  .hero-fade {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(77deg, rgba(20,20,20,1) 0%, rgba(20,20,20,0.85) 20%, transparent 55%),
+      linear-gradient(180deg, rgba(20,20,20,0) 0%, rgba(20,20,20,1) 100%);
+  }
+  .hero-content { position: relative; z-index: 2; max-width: 600px; }
+  .brand-tag {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    color: var(--nflx-red); font-weight: 700; letter-spacing: 0.2em;
+    text-transform: uppercase; font-size: 0.85rem;
+  }
+  .brand-tag::before {
+    content: ''; width: 3px; height: 1.2em; background: var(--nflx-red);
+  }
+  .hero-title {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 900; line-height: 1.05;
+    margin: 1rem 0;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.6);
+  }
+  .hero-title .accent { color: var(--nflx-red); }
+  .hero-meta {
+    display: flex; gap: 1rem; flex-wrap: wrap; align-items: center;
+    font-size: 0.9rem; color: #d2d2d2; margin: 1rem 0;
+  }
+  .meta-badge {
+    border: 1px solid #d2d2d2; padding: 0.15rem 0.5rem; font-size: 0.75rem; font-weight: 600;
+  }
+  .hero-desc {
+    font-size: 1.05rem; color: #e5e5e5; line-height: 1.6;
+    margin: 1.2rem 0; max-width: 560px;
+  }
+  .cta-row { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.5rem; }
+  .icon-btn {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    padding: 0.75rem 1.5rem; border-radius: 4px;
+    font-weight: 600; font-size: 1rem; text-decoration: none;
+  }
+  .section-title {
+    font-size: 1.4rem; font-weight: 700; margin: 3rem 4vw 1.25rem;
+  }
+  .qa-section { padding: 2rem 4vw 4rem; }
+  .qa-card {
+    background: var(--nflx-card);
+    border-radius: 8px; overflow: hidden;
+    margin-bottom: 0.5rem;
+  }
+  .qa-trigger {
+    width: 100%; text-align: left;
+    padding: 1.25rem 1.5rem;
+    background: transparent; border: none; color: #fff;
+    font-size: 1.05rem; font-weight: 600;
+    cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+    transition: background 0.2s;
+  }
+  .qa-trigger:hover { background: rgba(255,255,255,0.05); }
+  .qa-trigger .chevron { transition: transform 0.3s; }
+  .qa-card.open .chevron { transform: rotate(180deg); }
+  .qa-body {
+    max-height: 0; overflow: hidden; transition: max-height 0.4s ease;
+    padding: 0 1.5rem;
+  }
+  .qa-card.open .qa-body { max-height: 300px; padding-bottom: 1.5rem; }
+  .qa-body p { color: var(--nflx-muted); line-height: 1.7; font-size: 0.95rem; }
+  .spec-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem; padding: 0 4vw;
+  }
+  .spec-item {
+    background: var(--nflx-card); padding: 1.5rem; border-radius: 8px;
+    border-left: 3px solid var(--nflx-red);
+    transition: transform 0.3s, background 0.3s;
+  }
+  .spec-item:hover { transform: translateY(-4px); background: #262626; }
+  .spec-item .spec-label { color: var(--nflx-muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; }
+  .spec-item .spec-val { font-size: 1.2rem; font-weight: 700; margin-top: 0.4rem; }
+  .comparison-table {
+    width: 100%; border-collapse: collapse;
+    background: var(--nflx-card); border-radius: 8px; overflow: hidden;
+    padding: 4vw;
+  }
+  .comparison-table th, .comparison-table td {
+    padding: 1rem; text-align: left; border-bottom: 1px solid #333;
+  }
+  .comparison-table th { background: #1a1a1a; font-weight: 600; color: var(--nflx-red); }
+  .comparison-table tr:hover td { background: rgba(229, 9, 20, 0.05); }
+  .footer {
+    padding: 3rem 4vw; border-top: 1px solid #333;
+    color: var(--nflx-muted); font-size: 0.85rem;
+  }
+  .pulse-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #00e676; box-shadow: 0 0 10px #00e676;
+    animation: pulseGlow 1.8s ease-in-out infinite;
+  }
+  @keyframes pulseGlow {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.6; transform: scale(1.4); }
+  }
+  .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.8s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+  .stock-banner {
+    background: linear-gradient(90deg, #E50914 0%, #b20710 100%);
+    padding: 0.5rem 1rem; font-size: 0.85rem; font-weight: 600;
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    border-radius: 4px; margin-top: 1rem;
+  }
+  @media (max-width: 640px) {
+    .hero-section { min-height: 80vh; }
+    .feature-card { width: 220px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav-main" id="mainNav">
+  <div class="flex items-center justify-between">
+    <div class="flex items-center gap-8">
+      <a href="#" class="text-[var(--nflx-red)] text-2xl font-black tracking-tight">S26 ULTRA</a>
+      <div class="hidden md:flex gap-5 text-sm">
+        <a href="#features" class="hover:text-white text-gray-300 transition">Features</a>
+        <a href="#accessories" class="hover:text-white text-gray-300 transition">Accessories</a>
+        <a href="#specs" class="hover:text-white text-gray-300 transition">Specs</a>
+        <a href="#faq" class="hover:text-white text-gray-300 transition">Alexa AI</a>
+        <a href="#compare" class="hover:text-white text-gray-300 transition">Compare</a>
+      </div>
+    </div>
+    <a href="https://www.amazon.com/Samsung-Unlocked-Android-Smartphone-Charging/dp/B0GQYTNTRG?crid=GKMH3QSPD0CU&dib=eyJ2IjoiMSJ9.404XZlBrslZ8h9gNkWcEIfWZhtfPC9RSd32WG8RvnxSa-eMtl8huMbwUWzx-y5siwIeb6-t1NSd1Y_8R8rZ8TUPAajtKxdJTx2zWCLEYv4gVtNGdNWFCJ9Ga96vq--B1nr3l-GWdVtOfU_arxJIiBhXfJAHSZo6BkBehrnr91xNJhUrc-aglQ-Elxg9TJoSKMll5MmUkYBctwk9SBtRQAyb7SL-HRCMjBWMIwBMCHlA.Dv2qCnlahnQdv_DhSIEaubQcrfqJGpkOVYbG85_tVb4&dib_tag=se&keywords=samsung%2Bgalaxy%2Bs26%2Bultra&qid=1780543286&sprefix=%2Caps%2C369&sr=8-1&th=1&linkCode=ll2&tag=xurshid08-20&linkId=912bc5ba0585c6cb74b6810c67d391f3&language=en_US&ref_=as_li_ss_tl" target="_blank" rel="noopener" class="btn-buy icon-btn text-white text-sm px-4 py-2">
+      <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0a8 8 0 100 16A8 8 0 008 0zm.5 12H7v-1h1.5v1zM7 2.5h1.5v5.25L10.2 8.7l.6.75L8 10.95l-2.8-1.5.6-.75 1.2.95V2.5z"/></svg>
+      Buy Now
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-section">
+  <div class="hero-bg"></div>
+  <div class="hero-fade"></div>
+  <div class="hero-content">
+    <div class="brand-tag">Samsung · 2026</div>
+    <h1 class="hero-title">Galaxy <span class="accent">S26 Ultra</span><br>Cobalt Violet</h1>
+    <div class="hero-meta">
+      <span class="meta-badge">512GB</span>
+      <span>Unlocked Android</span>
+      <span>•</span>
+      <span class="flex items-center gap-2"><span class="pulse-dot"></span>In Stock</span>
+      <span>•</span>
+      <span style="color:#ffd700;">★★★★★</span>
+      <span>4.9 (12,847)</span>
+    </div>
+    <p class="hero-desc">
+      The most powerful Android smartphone, equipped with Privacy Display, Galaxy AI, AI Camera, and Super Fast Charging 3.0. Galaxy Buds4 Pro included as a gift — all in one place for the first time.
+    </p>
+    <div class="stock-banner">
+      <span class="pulse-dot"></span>
+      Limited Stock · Available for delivery today
+    </div>
+    <div class="cta-row">
+      <a href="https://www.amazon.com/Samsung-Unlocked-Android-Smartphone-Charging/dp/B0GQYTNTRG?crid=GKMH3QSPD0CU&dib=eyJ2IjoiMSJ9.404XZlBrslZ8h9gNkWcEIfWZhtfPC9RSd32WG8RvnxSa-eMtl8huMbwUWzx-y5siwIeb6-t1NSd1Y_8R8rZ8TUPAajtKxdJTx2zWCLEYv4gVtNGdNWFCJ9Ga96vq--B1nr3l-GWdVtOfU_arxJIiBhXfJAHSZo6BkBehrnr91xNJhUrc-aglQ-Elxg9TJoSKMll5MmUkYBctwk9SBtRQAyb7SL-HRCMjBWMIwBMCHlA.Dv2qCnlahnQdv_DhSIEaubQcrfqJGpkOVYbG85_tVb4&dib_tag=se&keywords=samsung%2Bgalaxy%2Bs26%2Bultra&qid=1780543286&sprefix=%2Caps%2C369&sr=8-1&th=1&linkCode=ll2&tag=xurshid08-20&linkId=912bc5ba0585c6cb74b6810c67d391f3&language=en_US&ref_=as_li_ss_tl" target="_blank" rel="noopener" class="btn-buy icon-btn text-white">
+        <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M21 7H3V3h18v4zm0 6H3v4h18v-4zm-4 5H7v2h10v-2z"/></svg>
+        Buy on Amazon
+      </a>
+      <a href="#features" class="btn-ghost icon-btn text-white">
+        <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        See Details
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES ROW -->
+<h2 class="section-title fade-in" id="features">🔥 Top Features</h2>
+<div class="row-scroll fade-in">
+  <div class="card-snap feature-card">
+    <img src="https://image.qwenlm.ai/public_source/864cf0cd-576d-4c37-952e-aad3293bab1a/159fa1c77-b338-48fd-9c02-70926caeb085.png" alt="AI Camera">
+    <div class="card-overlay">
+      <h4>AI Camera</h4>
+      <p>Neural network-powered smart camera</p>
+    </div>
+  </div>
+  <div class="card-snap feature-card">
+    <img src="https://image.qwenlm.ai/public_source/864cf0cd-576d-4c37-952e-aad3293bab1a/199fda25d-3a0d-44c7-a26d-6184e5199d96.png" alt="Privacy Display">
+    <div class="card-overlay">
+      <h4>Privacy Display</h4>
+      <p>Side-view protected screen</p>
+    </div>
+  </div>
+  <div class="card-snap feature-card">
+    <img src="https://image.qwenlm.ai/public_source/864cf0cd-576d-4c37-952e-aad3293bab1a/1903a9810-ec3c-4a75-b4fd-c9f17de84877.png" alt="Super Fast Charging">
+    <div class="card-overlay">
+      <h4>Super Fast Charging 3.0</h4>
+      <p>50% charge in just 15 minutes</p>
+    </div>
+  </div>
+  <div class="card-snap feature-card">
+    <img src="https://image.qwenlm.ai/public_source/864cf0cd-576d-4c37-952e-aad3293bab1a/123462b44-a0b9-4f62-897d-8cc53996cd23.png" alt="Galaxy AI">
+    <div class="card-overlay">
+      <h4>Galaxy AI</h4>
+      <p>On-device artificial intelligence</p>
+    </div>
+  </div>
+  <div class="card-snap feature-card">
+    <img src="https://image.qwenlm.ai/public_source/864cf0cd-576d-4c37-952e-aad3293bab1a/17585b667-bbea-447c-905d-3cd26f537473.png" alt="512GB">
+    <div class="card-overlay">
+      <h4>512GB Storage</h4>
+      <p>Limitless possibilities</p>
+    </div>
+  </div>
+  <div class="card-snap feature-card">
+    <img src="https://image.qwenlm.ai/public_source/864cf0cd-576d-4c37-952e-aad3293bab1a/17f0577e3-1941-4094-b322-dc9a000c4864.png" alt="Buds4 Pro">
+    <div class="card-overlay">
+      <h4>+ Buds4 Pro</h4>
+      <p>Included as a gift</p>
+    </div>
+  </div>
+</div>
+
+<!-- ACCESSORIES ROW -->
+<h2 class="section-title fade-in" id="accessories">🎁 Included Accessories</h2>
+<div class="row-scroll fade-in">
+  <div class="card-snap feature-card" style="width:360px;">
+    <img src="https://image.qwenlm.ai/public_source/864cf0cd-576d-4c37-952e-aad3293bab1a/17f0577e3-1941-4094-b322-dc9a000c4864.png" alt="Bundle">
+    <div class="card-overlay">
+      <h4>Full Bundle</h4>
+      <p>Smartphone + Buds4 Pro + Charger</p>
+    </div>
+  </div>
+  <div class="card-snap feature-card" style="width:360px;">
+    <img src="https://image.qwenlm.ai/public_source/864cf0cd-576d-4c37-952e-aad3293bab1a/1eff007ad-bf4c-428a-9102-1097ad6a9ae8.png" alt="Buds4 Pro">
+    <div class="card-overlay">
+      <h4>Galaxy Buds4 Pro</h4>
+      <p>ANC, Hi-Fi, Cobalt Violet</p>
+    </div>
+  </div>
+  <div class="card-snap feature-card" style="width:360px;">
+    <img src="https://image.qwenlm.ai/public_source/864cf0cd-576d-4c37-952e-aad3293bab1a/17585b667-bbea-447c-905d-3cd26f537473.png" alt="S26 Ultra">
+    <div class="card-overlay">
+      <h4>S26 Ultra Cobalt Violet</h4>
+      <p>Unlocked · 2026 Model</p>
+    </div>
+  </div>
+</div>
+
+<!-- SPECS -->
+<h2 class="section-title fade-in" id="specs">⚙️ Technical Specifications</h2>
+<div class="spec-grid fade-in">
+  <div class="spec-item">
+    <div class="spec-label">Processor</div>
+    <div class="spec-val">Snapdragon 8 Gen 4</div>
+  </div>
+  <div class="spec-item">
+    <div class="spec-label">Storage</div>
+    <div class="spec-val">512GB / 12GB RAM</div>
+  </div>
+  <div class="spec-item">
+    <div class="spec-label">Display</div>
+    <div class="spec-val">6.9" QHD+ Privacy Display</div>
+  </div>
+  <div class="spec-item">
+    <div class="spec-label">Camera</div>
+    <div class="spec-val">200MP AI Camera System</div>
+  </div>
+  <div class="spec-item">
+    <div class="spec-label">Battery</div>
+    <div class="spec-val">5500mAh · Fast Charge 3.0</div>
+  </div>
+  <div class="spec-item">
+    <div class="spec-label">OS</div>
+    <div class="spec-val">Android 16 · One UI 8</div>
+  </div>
+  <div class="spec-item">
+    <div class="spec-label">AI</div>
+    <div class="spec-val">Galaxy AI + Alexa</div>
+  </div>
+  <div class="spec-item">
+    <div class="spec-label">Color</div>
+    <div class="spec-val">Cobalt Violet</div>
+  </div>
+</div>
+
+<!-- ALEXA AI Q&A -->
+<h2 class="section-title fade-in" id="faq">️ Ask Alexa AI</h2>
+<section class="qa-section fade-in">
+  <div class="grid md:grid-cols-2 gap-6">
+    <div>
+      <div class="qa-card" onclick="toggleQa(this)">
+        <button class="qa-trigger">
+          <span>What camera features does it have?</span>
+          <svg class="chevron" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="qa-body">
+          <p>200MP main camera, 12MP ultra-wide, 50MP periscope telephoto (5x optical zoom), and 10MP telephoto (3x). The neural network-powered AI camera delivers perfect results for night shots, portraits, and 8K video.</p>
+        </div>
+      </div>
+      <div class="qa-card" onclick="toggleQa(this)">
+        <button class="qa-trigger">
+          <span>Is it compatible with other Galaxy devices?</span>
+          <svg class="chevron" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="qa-body">
+          <p>Yes! Fully compatible with Galaxy Watch, Galaxy Buds4 Pro, Galaxy Tab, and all other Samsung devices. The Galaxy ecosystem enables fast file sharing, call handoff, and Multi-Control capabilities.</p>
+        </div>
+      </div>
+      <div class="qa-card" onclick="toggleQa(this)">
+        <button class="qa-trigger">
+          <span>What Galaxy AI features are included?</span>
+          <svg class="chevron" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="qa-body">
+          <p>Live Translate, Note Assist, Photo Assist (AI editing), Circle to Search, Browsing Assist, and Chat Assist — all running on-device to ensure maximum privacy.</p>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="qa-card" onclick="toggleQa(this)">
+        <button class="qa-trigger">
+          <span>Why you might like this</span>
+          <svg class="chevron" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="qa-body">
+          <p>Because this is the most powerful Android flagship of 2026. Titanium frame, Privacy Display, 7 years of update guarantees, and Buds4 Pro included as a gift. A perfect choice as an investment.</p>
+        </div>
+      </div>
+      <div class="qa-card" onclick="toggleQa(this)">
+        <button class="qa-trigger">
+          <span>Compare with similar</span>
+          <svg class="chevron" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="qa-body">
+          <p>The S26 Ultra is 30% faster than the S25 Ultra, has 2x more AI capabilities, features the first-ever Privacy Display, and is the only model that comes with Buds4 Pro.</p>
+        </div>
+      </div>
+      <div class="qa-card" onclick="toggleQa(this)">
+        <button class="qa-trigger">
+          <span>Ask something else</span>
+          <svg class="chevron" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="qa-body">
+          <p>Full information, customer reviews, and more FAQs are available on the Amazon page. Click the button below to find answers to all your questions.</p>
+          <div style="margin-top:1rem;">
+            <a href="https://www.amazon.com/Samsung-Unlocked-Android-Smartphone-Charging/dp/B0GQYTNTRG?crid=GKMH3QSPD0CU&dib=eyJ2IjoiMSJ9.404XZlBrslZ8h9gNkWcEIfWZhtfPC9RSd32WG8RvnxSa-eMtl8huMbwUWzx-y5siwIeb6-t1NSd1Y_8R8rZ8TUPAajtKxdJTx2zWCLEYv4gVtNGdNWFCJ9Ga96vq--
